@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0a0a0a;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #a855f7;
+}
+
+.hero p {
+  margin: 15px 0;
+}
+
+.hero button {
+  padding: 15px 30px;
+  background: #a855f7;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* QUIZ */
+.quiz {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.question button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #9333ea;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+/* STEPS */
+.steps {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #111;
+  padding: 30px;
+  border-radius: 15px;
+  width: 200px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.1);
+}
+
+/* FORMATION */
+.formation {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.formation ul {
+  list-style: none;
+}
+
+.formation li {
+  margin: 10px 0;
+}
+
+/* PRIX */
+.price {
+  padding: 80px 20px;
+  text-align: center;
+  background: #111;
+}
+
+.amount {
+  font-size: 3rem;
+  color: #a855f7;
+}
+
+.price button {
+  margin-top: 20px;
+  padding: 15px 30px;
+  background: #a855f7;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}

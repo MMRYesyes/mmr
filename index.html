@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>MMR - Make Money Reels</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Gagne de l'argent avec les Reels</h1>
+    <p>Sans montrer ta tête • Même si tu pars de 0</p>
+    <button onclick="scrollToQuiz()">Accéder au système MMR</button>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="quiz" id="quiz">
+    <h2>Est-ce que MMR est fait pour toi ?</h2>
+
+    <div class="question">
+      <p>Tu veux gagner de l'argent en ligne ?</p>
+      <button onclick="nextQuestion()">Oui</button>
+    </div>
+
+    <div class="question hidden">
+      <p>Tu es actif sur TikTok / Instagram ?</p>
+      <button onclick="nextQuestion()">Oui</button>
+    </div>
+
+    <div class="question hidden">
+      <p>Tu préfères rester anonyme ?</p>
+      <button onclick="showResult()">Oui</button>
+    </div>
+
+    <div class="result hidden">
+      <h3>🎯 MMR est fait pour toi</h3>
+      <p>Un système simple pour monétiser les Reels.</p>
+    </div>
+  </section>
+
+  <!-- COMMENT CA MARCHE -->
+  <section class="steps">
+    <h2>Comment ça marche</h2>
+
+    <div class="cards">
+      <div class="card">🔥 Trouver une niche virale</div>
+      <div class="card">🎬 Créer des Reels simples</div>
+      <div class="card">💰 Monétiser automatiquement</div>
+    </div>
+  </section>
+
+  <!-- FORMATION -->
+  <section class="formation">
+    <h2>Ce que tu vas apprendre</h2>
+    <ul>
+      <li>Choisir les niches qui paient</li>
+      <li>Créer des Reels sans visage</li>
+      <li>Comprendre l’algorithme</li>
+      <li>Monétiser avec MMR</li>
+      <li>Scaler et automatiser</li>
+    </ul>
+  </section>
+
+  <!-- PRIX -->
+  <section class="price">
+    <h2>Accès complet MMR</h2>
+    <p class="amount">50€</p>
+    <button>Accès immédiat</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
